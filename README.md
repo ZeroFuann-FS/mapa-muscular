@@ -2,6 +2,8 @@
 
 El cuerpo de frente y de espalda, que se pinta según lo que entrenaste. Lo hice para [Brío](https://github.com/ZeroFuann-FS/brio), mi app de comida y gym, y aquí está suelto para que lo uses en la tuya.
 
+**[Pruébalo en vivo](https://mapa-muscular-zerofuann.vercel.app)**
+
 ![Se tocan el pecho, los hombros, los cuádriceps y los glúteos, y cada uno se pinta más fuerte](img/mapa.gif)
 
 **Hecho con** React y TypeScript. No usa imágenes ni librerías: el cuerpo es SVG.
