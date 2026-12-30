@@ -1,0 +1,22 @@
+:root { color-scheme: dark; --bg: #0a0a0b; --tx: #f4f4f5; --suave: #b4b4ba; --tenue: #8e8e93; --linea: #2b2b2e; }
+* { box-sizing: border-box; margin: 0; }
+body { background: var(--bg); color: var(--tx); font: 17px/1.5 "Archivo Variable", system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
+main { display: grid; grid-template-columns: 1.15fr 1fr; align-items: center; gap: 6vw; max-width: 1240px; min-height: 100svh; margin: auto; padding: 32px 40px; }
+.mapa { height: min(86svh, 780px); }
+.mapa path:focus-visible { outline: none; stroke: var(--tx); stroke-width: 2.500; }
+section { min-height: 620px; display: flex; flex-direction: column; }
+h1 { font-size: clamp(2.3rem, 4.4vw, 3.6rem); font-weight: 800; font-variation-settings: "wdth" 118; letter-spacing: -.045em; line-height: 1; text-wrap: balance; }
+.sub { margin-top: 16px; color: var(--suave); }
+button { border: 0; background: none; color: inherit; font: inherit; cursor: pointer; }
+.dias { display: flex; flex-wrap: wrap; gap: 4px 26px; margin: 24px 0 12px; border-bottom: 1px solid var(--linea); }
+.dias button { min-height: 44px; padding: 0; color: var(--tenue); border-bottom: 2px solid transparent; }
+.dias button:hover { color: var(--tx); } .dias button[aria-pressed="true"] { color: var(--tx); font-weight: 600; border-color: var(--tx); }
+ul { flex: 1; padding: 0; list-style: none; }
+li { display: grid; grid-template-columns: 124px 1fr 28px 44px; align-items: center; gap: 12px; min-height: 44px; }
+.barra { height: 6px; background: var(--linea); } .barra i { display: block; height: 100%; transition: width .25s; }
+b { font-variant-numeric: tabular-nums; text-align: right; } li button { height: 44px; font-size: 22px; color: var(--tenue); } li button:hover { color: var(--tx); }
+.nada { display: block; padding-top: 12px; color: var(--tenue); }
+.colores { margin: 20px 0; } .colores button { width: 28px; height: 28px; margin-right: 14px; border-radius: 50%; outline-offset: 3px; } .colores button[aria-pressed="true"] { outline: 2px solid var(--tx); }
+.pie a { margin-right: 24px; text-underline-offset: 5px; }
+a { color: var(--tx); }
+@media (max-width: 800px) { main { grid-template-columns: 1fr; gap: 28px; padding: 24px 20px; } .mapa { height: 58svh; } section { min-height: 0; } }
