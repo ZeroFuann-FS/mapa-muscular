@@ -1,6 +1,6 @@
 /* Mapa del cuerpo en SVG, de frente y de espalda. Cada músculo se pinta más fuerte entre más series lleva.
    Sin librerías: solo React. */
-import type { CSSProperties, KeyboardEvent } from "react";
+import type { CSSProperties, KeyboardEvent, MouseEvent } from "react";
 
 export const MUSCULOS = {
   trapecio: "Trapecio", hombros: "Hombros", pecho: "Pecho", biceps: "Bíceps", triceps: "Tríceps", antebrazos: "Antebrazos",
@@ -83,6 +83,7 @@ export default function MapaMuscular({
               style={{ transition: "fill .25s", cursor: alTocar ? "pointer" : undefined }}
               {...(alTocar && {
                 onClick: () => alTocar(m),
+                onMouseDown: (e: MouseEvent) => e.preventDefault(), // con el mouse no sale el recuadro de foco; con Tab sí
                 ...(primero && {
                   role: "button", tabIndex: 0, "aria-label": `${nombre(m)}: ${n}`,
                   onKeyDown: (e: KeyboardEvent) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); alTocar(m); } },
